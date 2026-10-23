@@ -262,7 +262,7 @@ fn test_show_config_serialization() {
     paths.insert("empty".to_string(), Some(Vec::new()));
     let options = CompilerOptions {
         paths: Some(Arc::new(paths)),
-        plugins: Some(vec![PluginImport { name: "plugin".to_string() }]),
+        plugins: Some(vec![PluginImport { name: "plugin".to_string(), ..Default::default() }]),
         max_node_module_js_depth: Some(0),
         ..Default::default()
     };
